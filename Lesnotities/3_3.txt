@@ -1,0 +1,21 @@
+Introductie geodatabanken
+-------------------------------
+
+wat is een databank --> soort centrale kast met verschillende lades en mappen 
+    - gestandardiseerde schemas met tabellen
+
+elke transactie: acid
+    - atomicity: alles lukt of alles mislukt
+    - consistency: consistente regels voor heel de tabel
+    - isolatie: transacties zijn onderling van elkaar gescheiden --> volgorde is belangrijk
+
+Relationeel model
+---------------------
+
+conceptueel:
+    -erd: ------------------------> komt sws op het examen
+        -eerst entiteiten opstellen
+        -dan koppelingen maken
+
+databank:
+    view: datatabel met filters ; materialized view: is een nieuwe tabel op basis van de filter (maar er blijft een connectie met de originele tabel indien er veranderingen zijn)

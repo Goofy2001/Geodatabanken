@@ -1,0 +1,34 @@
+# REST API — Locaties
+# Vereist: REST Client extensie (humao.rest-client)
+# Klik op "Send Request" boven een request om het uit te voeren.
+
+@base = http://localhost:3000/api
+
+###
+# Test server
+GET http://localhost:3000
+
+
+###
+# Haal alle locaties op
+GET {{base}}/locaties
+
+###
+# Haal één locatie op (vervang 1 door een bestaand ID)
+GET {{base}}/locaties/1
+
+###
+# Filter op categorie (extra uitdaging 1)
+GET {{base}}/locaties?categorie=natuur
+
+###
+# Zoek op naam (extra uitdaging 2)
+GET {{base}}/locaties/search?q=park
+
+###
+# Locaties binnen 2 km van centrum Gent (extra uitdaging 3)
+GET {{base}}/locaties/nabij?lat=51.054&lng=3.717&km=2
+
+###
+# Statistieken per categorie (extra uitdaging 4)
+GET {{base}}/stats
